@@ -1,16 +1,16 @@
 <application>
   <component name="LocalDatabaseDriverManager" version="201">
     <driver id="mongo.4">
-      <artifact id="MongoDB" name="MongoDB" use="true" version="1.20" />
+      <artifact id="MongoDB" name="MongoDB" use="true" version="1.24" />
+    </driver>
+    <driver id="postgresql">
+      <artifact id="PostgreSQL" name="PostgreSQL" use="true" version="42.7.13" />
     </driver>
     <driver id="sqlite.xerial">
       <artifact id="Xerial SQLiteJDBC" name="Xerial SQLiteJDBC" use="true" version="3.45.1" />
     </driver>
-    <driver id="postgresql">
-      <artifact id="PostgreSQL" name="PostgreSQL" use="true" version="42.7.3" />
-    </driver>
     <driver id="mysql.8">
-      <artifact id="MySQL ConnectorJ" name="MySQL ConnectorJ" use="true" version="8.2.0" />
+      <artifact id="MySQL ConnectorJ" name="MySQL ConnectorJ" use="true" version="26.7.0" />
     </driver>
   </component>
 </application>

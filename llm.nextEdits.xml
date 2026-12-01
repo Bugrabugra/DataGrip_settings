@@ -3,4 +3,7 @@
   "enabled": false,
   "legacyMlCompletionResetApplied": true
 }]]></component>
+  <component name="NextEditUnifiedModelMigrationState">
+    <option name="migrationDone" value="true" />
+  </component>
 </application>
