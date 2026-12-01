@@ -1,11 +1,11 @@
 <application>
-  <component name="Vcs.Log.App.Settings">
-    <option name="COLUMN_ID_ORDER">
+  <component name="GitRememberedInputs">
+    <option name="visitedUrls">
       <list>
-        <option value="Default.Root" />
-        <option value="Default.Subject" />
-        <option value="Default.Author" />
-        <option value="Default.Date" />
+        <UrlAndUserName>
+          <option name="url" value="http://github.com" />
+          <option name="userName" value="Bugrabugra" />
+        </UrlAndUserName>
       </list>
     </option>
   </component>
