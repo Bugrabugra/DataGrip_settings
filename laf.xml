@@ -1,5 +1,7 @@
 <application>
   <component name="LafManager">
-    <laf themeId="ExperimentalDark" />
+    <lafs-to-previous-schemes>
+      <laf-to-scheme laf="ExperimentalDark" scheme="_@user_Islands Dark" />
+    </lafs-to-previous-schemes>
   </component>
 </application>
